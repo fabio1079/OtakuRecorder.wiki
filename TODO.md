@@ -12,4 +12,5 @@
 * [ ] - Add a user login system.
 * [ ] - Let users categorize its animes/mangas as public and private so he can show to other people what he is watching/reading.
 * [ ] - Add a five stars rating system to anime/manga.
-
+* [ ] - Let a user add friends(the friend must accept the request).
+* [ ] - Let the user's friends knows of the last updates on the user anime/manga public lists.
