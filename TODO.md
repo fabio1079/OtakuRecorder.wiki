@@ -2,7 +2,7 @@
 # Todo List
 
 * [ ] - Add site urls to manga create page.
-* [ ] - Add site urls to anime edit page.
+* [x] - Add site urls to anime edit page.
 * [ ] - Add site urls to manga edit page.
 * [ ] - Let anime/manga to have more than one author.
 * [ ] - use a modal to create a new author on anime/manga create/edit pages.
